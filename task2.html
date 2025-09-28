@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astana IT University - Layout</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .layout {
+      display: grid;
+      grid-template-areas: "sidebar main";
+      grid-template-columns: 250px 1fr;
+      height: calc(100vh - 120px); /* учитываем nav + footer */
+    }
+    aside { grid-area: sidebar; background: #f4f4f4; padding: 20px; border-right: 2px solid #ddd; }
+    main { grid-area: main; padding: 20px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">Astana IT University</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="task2.html">Layout</a></li>
+      <li><a href="task3.html">Gallery</a></li>
+      <li><a href="task4.html">Portfolio</a></li>
+    </ul>
+  </nav>
+
+  <div class="layout">
+    <aside>
+      <h3>Departments</h3>
+      <ul>
+        <li>Computer Science</li>
+        <li>Cybersecurity</li>
+        <li>AI & Data Science</li>
+        <li>Software Engineering</li>
+      </ul>
+    </aside>
+    <main>
+      <h2>Welcome to AITU Layout Page</h2>
+      <p>AITU actively implements international educational standards, develops partnerships with leading IT companies and research centers worldwide, and supports students in launching their own startups and projects. Special attention is given to practical skills, digital competencies, and the development of leadership qualities.
+The university offers a modern infrastructure: innovative laboratories, an atrium for communication and collaboration, comfortable learning spaces, as well as opportunities for scientific and creative self-realization.
+Astana IT University is a place where knowledge turns into real solutions, and education becomes the foundation for Kazakhstan’s sustainable future.</p>
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2025 Astana IT University | Astana, Kazakhstan</p>
+  </footer>
+</body>
+</html>

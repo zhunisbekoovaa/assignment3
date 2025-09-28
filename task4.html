@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astana IT University - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .portfolio {
+      display: grid;
+      grid-template-areas: "projects sidebar";
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+    .projects { grid-area: projects; display: flex; gap: 20px; flex-wrap: wrap; }
+    .sidebar { grid-area: sidebar; background: #f4f4f4; padding: 20px; border-left: 2px solid #ddd; }
+    .project-card {
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 15px;
+      width: 250px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      transition: box-shadow 0.3s;
+    }
+    .project-card:hover { box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+    .project-card button {
+      margin-top: auto;
+      padding: 10px;
+      background: #003366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">Astana IT University</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="task2.html">Layout</a></li>
+      <li><a href="task3.html">Gallery</a></li>
+      <li><a href="task4.html">Portfolio</a></li>
+    </ul>
+  </nav>
+
+  <div class="portfolio">
+    <div class="projects">
+      <div class="project-card">
+        <h3>Project A</h3>
+        <p>AI-powered chatbot for education.</p>
+        <button>See More</button>
+      </div>
+      <div class="project-card">
+        <h3>Project B</h3>
+        <p>Smart campus IoT system.</p>
+        <button>See More</button>
+      </div>
+      <div class="project-card">
+        <h3>Project C</h3>
+        <p>Cybersecurity awareness platform.</p>
+        <button>See More</button>
+      </div>
+    </div>
+    <div class="sidebar">
+      <h3>About AITU</h3>
+      <p>Astana IT University provides opportunities for research, innovation, and collaboration with leading IT companies.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Astana IT University | Astana, Kazakhstan</p>
+  </footer>
+</body>
+</html>
